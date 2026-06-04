@@ -1,0 +1,12 @@
+.fotos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fotos img {
+  width: 120px !important; /* força diminuir */
+  height: auto;
+  margin: 8px;
+  border-radius: 10px;
+}

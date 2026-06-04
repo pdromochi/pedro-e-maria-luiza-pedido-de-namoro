@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>PEDRO E MARIA LUIZA ❤️</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ffffff, #8f7373, #d61919);
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+h1 {
+  color: #0e0d0d;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sim {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.nao {
+  background-color: #f44336;
+  color: white;
+}
+
+#resposta {
+  display: none;
+  margin: 30px;
+}
+
+.galeria button {
+  background-color: white;
+  color: #d61919;
+  font-weight: bold;
+}
+
+.imagem-grande {
+  margin-top: 20px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Tela inicial -->
+<div class="container" id="pergunta">
+  <h1>Maria Luiza, você aceitou namorar comigo?</h1>
+  <button class="sim" onclick="aceitou()">SIM</button>
+  <button class="nao" onclick="negou()">NÃO</button>
+</div>
+
+<!-- Tela após SIM -->
+<div id="resposta">
+
+<h1>Meu amor, </h1>
+<h3>Espero que esse pedido tenha superado suas expectativas e tenha te surpreendido. 
+Quero que esse momento fique guardado para sempre nas nossas memórias, para que um dia possamos contar 
+aos nossos filhos como eu pedi a mãe deles em namoro… 
+
+Eu me lembro como se fosse hoje da primeira vez que fiquei com você, lá em 2022, quando você deu 
+uma chance para um rapazinho meio bobo, meio feio, mas completamente apaixonado por você, que 
+inclusive falou que te amava nos primeiros 5 minutos de conversa kkkkkkkk. Acho que ali eu te assustei
+um pouco 😂😂, e a vida acabou fazendo com que seguíssemos caminhos diferentes. Mas, mesmo assim, 
+dentro do meu coração eu sempre tive a certeza de que ainda iria te encontrar novamente. E foi exatamente 
+o que aconteceu… Finalzinho de 2025, nos reencontramos, e foi aí que eu pensei: “agora quem vai se apaixonar 
+é ela”. Dito e feito… se apaixonou😜 (eu espero). Só não contava que eu também iria me apaixonar de novo, mas,
+ era impossível não me apaixonar. Impossível não me apaixonar pelo par de olhos mais lindos e encantadores
+  desse mundo. Aqueles olhos pelos quais eu moveria céus e terra só para ver brilhar. Impossível não me apaixonar 
+  pela menina delicada, doce, educada, gentil, inteligente, companheira, e claro, a mais linda de desse universo.
+E foi aí que eu percebi que eu estava realmente apaixonado por você de novo… ou melhor, eu nunca deixei de estar. 
+O sentimento sempre esteve aqui dentro, você só fez ele reacender, e multiplicar um milhão de vezes o que eu sentia.
+Hoje eu tenho certeza de que você é a mulher da minha vida. A mulher com quem eu quero dividir meus sonhos, compartilhar minhas 
+alegrias e também enfrentar os momentos difíceis. Eu quero ser, para sempre, o seu melhor amigo. 
+O homem que vai te ouvir, te respeitar e te amar profundamente todos os dias da nossa vida. Eu te amo muito, minha princesa. 
+E que essa data que começa hoje se repita por muitos e muitos anos… o dia em que você disse “sim” para mim, e eu me tornei o seu eterno namorado.
+Te amo! ❤️ </h3>
+
+<h1> </h1>
+
+<!-- GALERIA -->
+<div class=".fotos">
+  <img src="foto1.jpeg">
+  <img src="foto2.jpeg">
+  <img src="foto3.jpeg">
+  <img src="foto4.jpeg">
+  <img src="foto7.jpeg">
+  <img src="foto8.jpeg">
+</div>
+
+<!-- imagem grande -->
+<div id="imagemGrande"></div>
+
+</div>
+
+<script>
+function aceitou() {
+  document.getElementById("pergunta").style.display = "none";
+  document.getElementById("resposta").style.display = "block";
+}
+
+function negou() {
+  alert("Erro crítico 😡 Tente novamente!");
+  location.reload();
+}
+
+function abrirImagem(src) {
+  document.getElementById("imagemGrande").innerHTML =
+    `<img src="${src}" class="imagem-grande">`;
+}
+</script>
+
+</body>
+</html>
